@@ -1,0 +1,14 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" rx="220" fill="#F4EFE7"/>
+  <rect x="70" y="70" width="884" height="884" rx="190" fill="url(#paint0_linear)" fill-opacity="0.9"/>
+  <circle cx="512" cy="512" r="394" fill="#0E5C4A"/>
+  <circle cx="512" cy="512" r="337" stroke="#E2C08A" stroke-width="16"/>
+  <path d="M360 266H544C655 266 732 327 732 418C732 487 688 541 618 559C700 574 756 634 756 716C756 819 674 886 543 886H360V266ZM527 521C594 521 636 487 636 435C636 383 594 351 528 351H457V521H527ZM538 801C614 801 660 763 660 705C660 647 615 608 538 608H457V801H538Z" fill="#FFFFFF"/>
+  <text x="512" y="936" text-anchor="middle" fill="#E2C08A" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="700" letter-spacing="12">BERO</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="140" y1="120" x2="880" y2="920" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C19053" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#0E5C4A" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+</svg>
